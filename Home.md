@@ -326,7 +326,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 </details>
 
 <details>
-  <summary><strong>Cuestionario - Ministerio de Trabajo y Economía Social</strong></summary>
+  <summary><strong>Entrevista #20 20/04/20 - Ministerio de Trabajo y Economía Social</strong></summary>
 								  
 SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
 
