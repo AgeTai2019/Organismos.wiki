@@ -1,7 +1,7 @@
 # Barrio del Pilar
 
 <details>
-<summary><strong>Entrevista #17 - Ministerio de Ciencia e Innovación - Instituto Salud Carlos III</strong></summary>
+<summary><strong>Entrevista #18 - Ministerio de Ciencia e Innovación - Instituto Salud Carlos III</strong></summary>
 Prestacion de servicios , cientificos tecnicos. Fomento y ejecucion de la investigacion en ciencias de salud y de la vida.
 Institucion de ambito estatal.
 Centro de microbiologia
@@ -163,6 +163,20 @@ Paseo de la Castellana 162
 * Productividad en base al rendiemiento
 </details>
 
+<details>
+   <summary><strong>Entrevista #19 - Sede 2 - Cestic - Ministerio de Defensa</strong></summary>
+<br \>
+
+Castellana 109
+
+  nuevo cpd
+#### PRODUCTIVIDAD:
+desde el primer momento
+
+### Reparto de Plazas
+en principio 14-15
+Por entrevista, el director. necesidad y deseo del funcionario
+</details>
 # Linea 9
 <details>
   <summary><strong>Entrevista #6 - 6/4/20 17:30 - Ministerio de Asuntos Exteriores, Unión Europea y Cooperación</strong></summary>
@@ -361,11 +375,9 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 # Arturo Soria
 
 <details>
-   <summary><strong> Cestic - Ministerio de Defensa</strong></summary>
+   <summary><strong>Entrevista #19 - Sede 1 - Cestic - Ministerio de Defensa</strong></summary>
 <br \>
 
-pozuelo
-castellana 109
 arturo soria 289
   nuevo cpd
 #### PRODUCTIVIDAD:
