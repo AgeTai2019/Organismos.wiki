@@ -104,7 +104,7 @@ Aparte de lo que ofrece el INAP, ¿hay formación específica para puesto TIC?
 
 
 <details> 
-<summary>Entrevista #8 - 11/4/2020 11:00 -  Ministerio de Hacienda y Función Pública - IEF</summary>
+<summary>Entrevista #12 - 11/4/2020 11:00 -  Ministerio de Hacienda y Función Pública - IEF</summary>
 <br \>
 
 @Avda. del Cardenal Herrera Oria, 378  
