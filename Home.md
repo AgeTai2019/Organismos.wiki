@@ -505,6 +505,14 @@ Paseo de la Infanta Isabel 1
 #### Niveles, Productividades y bufandas	
 </details>
 
+<details>
+    <summary> 21/04/2022 - Ministerio de Sanidad - División TIC</summary>
+<br \>
+[Mini resumen](https://docs.google.com/document/d/1VPog5g3xh172P_pK-KQtS9neahHZ-h37ej-ALvYRS9o/edit?usp=drivesdk)
+
+</details>
+
+
 # Pozuelo
 
 <details>
