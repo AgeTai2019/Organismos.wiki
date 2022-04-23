@@ -489,6 +489,10 @@ Por entrevista, el director. necesidad y deseo del funcionario
 Plazas solicitadas: 54, 30 en UPIS
 
 [Entrevista](https://docs.google.com/document/d/1OFBL8dD5gA7kn6xrZCtBiYh-LJ4_5AAv/edit?rtpof=true)
+[Cuestionario Entrevista 2](https://docs.google.com/document/d/1gJCAsGXid-EIttfrgCsSyrf1v7mu5V42/edit?rtpof=true)
+[MIniresumen1](https://docs.google.com/document/d/1ukQxHe218WE1no9dWI3gIFJ61R1gPXlTUBAfNQcTtPU/edit)
+[MIniresumen2](https://docs.google.com/document/d/1twgjp4CwxTv_xY5iQI4ldF4lf4AGupb3fAXHr277VlA/edit)
+
 
 
 
