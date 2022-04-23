@@ -450,7 +450,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 <details> 
 <summary><strong>Entrevista #22 - 21/4/2020 11:00 -  Ministerio de Hacienda y Función Pública - G. de Servicios Web, Transparencia y Protección de Datos</strong></summary>
 
-* Ubicación: Calle Alcalá nº 9 – 4ª planta.`<br \>`
+* Ubicación: Calle Alcalá nº 9 – 4ª planta.
 [Plantilla Entrevista](https://docs.google.com/document/d/1s1-USiiMLnAohMVODYiFo6IMt5QmVdAs/edit)
 [Miniresumen](https://docs.google.com/document/d/1dvPl--mvB8ue62bez-o6gwrlOLrGZdB6-RU6403BoeY/edit)
 
