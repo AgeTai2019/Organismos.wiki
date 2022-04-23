@@ -135,6 +135,14 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 
 </details>
 
+<details> 
+<summary><strong>Entrevista #26 - 4/4/2022 -  Instituto Nacional de Estadística - S.G. TIC</strong></summary>
+<br \>
+
+* [MIniresumen1](https://docs.google.com/document/d/15HXaPiuIR0rib2NDT4iKQMNi21QZPYFKwHFEUuLY3dk/edit)
+[Miniresumen2](https://docs.google.com/document/d/1ETk_6xzbDQ4TtLevnHpdZ1B9aRHOIHvQxBjXlMK8qLc/edit)
+</details>
+
 # Cuzco
 <details>
   <summary><strong>Entrevista #1 - 7/4/20 10:00 - Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
