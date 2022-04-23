@@ -93,7 +93,7 @@ Aparte de lo que ofrece el INAP, ¿hay formación específica para puesto TIC?
 <details>
   <summary><strong>Entrevista #9 - 7/4/20 17:00 - IMSERSO</strong></summary>
 <br \>
-								
+                
 * AVDA. DE LA ILUSTRACIÓN, S/N
 * ![lineas_emt_982x550](https://user-images.githubusercontent.com/5049260/163725016-8adf0ac2-2c27-4cc0-bb4a-a5f516dc4a5a.png) 49 , 134
 * ![Logotipo-Metro_Principal_RGB_0 (1)](https://user-images.githubusercontent.com/5049260/163724769-1b6bf8a2-0c1d-4b3f-b89e-587d50653137.png)
@@ -130,14 +130,15 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 <summary><strong>Entrevista #24 - 22/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - D. Gral. Catastro</strong></summary>
 <br \>
 * Paseo de la Castellana 272
-[Miniresumen1](https://docs.google.com/document/d/1zT7pr1FO0c7ACD68tUWuyuQv8-kxcrvoFm00YA5IlSs/edit)
+<br \>
+[Resumen](https://docs.google.com/document/d/1zT7pr1FO0c7ACD68tUWuyuQv8-kxcrvoFm00YA5IlSs/edit)
 
 </details>
 
 # Cuzco
 <details>
   <summary><strong>Entrevista #1 - 7/4/20 10:00 - Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
-								
+                
 SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing)
 #### Funciones
 #### Ubicación y transporte público
@@ -148,7 +149,7 @@ SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBU
 
 <details>
   <summary><strong>Entrevista #13 - 12/4/20 10:00 - Ministerio de Ciencia e Innovación</strong></summary>
-								          
+                          
 Paseo de la Castellana 162
 #### Presentación y Funciones
 #### Ubicación y transporte público
@@ -156,11 +157,11 @@ Paseo de la Castellana 162
 </details>
 <details>
   <summary><strong>Entrevista #16 - 19/4/20 11:00 - Ministerio de Industria, Comercio y Turismo</strong></summary>
-	<br \>	
+  <br \>  
   # Subdirección Gral. TIC
-    	1 sgtic
+      1 sgtic
       1 pyme
-      2 rrhh					
+      2 rrhh          
 
 #### Funciones
 * Necesidad sobre todo de desarrollo, y puede que alguna persona interna del CAU para gestionar la empresa que lleve el CAU.
@@ -190,7 +191,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 <details>
   <summary><strong>Entrevista #6 - 6/4/20 17:30 - Ministerio de Asuntos Exteriores, Unión Europea y Cooperación</strong></summary>
-	
+  
 #### Presentación y Funciones
 * Se lleva todo lo relacionado con las tecnologías del ministerio: (Redes, Sistemas, virtualización, VMWare, Seguridad, firewall, desarrollo informático, BD, programación)
 * Subdirección de 70-73 funcionarios
@@ -201,25 +202,25 @@ Por entrevista, el director. necesidad y deseo del funcionario
 * Porcentajes de plazas desarrollo y sistemas: 30-35 en desarrollo y 30-35 en sistemas. Pero se pueden cambiar a funcionarios de un departamento a otro.
 * Reparto de plazas: Al entrar se pregunta qué preferencia hay además de las necesidades que hay en la subdirección. Puede ocurrir que por necesidades se le pida a alguien que entre en el sitio que no pidió, pero se le intenta pasar al sitio que pidió al cabo del año, porque lo importante es que esté contenta.
 * Tareas en cuanto a desarrollo: 196 aplicaciones.
-	- visados.
-	- aplicaciones para ciudadanos españoles en exterior (pasaportes, visados..).
-	- interrelación con la UE.
-	- Aplicaciones de información clasificada.(de todo, tareas de programación, diseño, gestión, desarrollo).
+  - visados.
+  - aplicaciones para ciudadanos españoles en exterior (pasaportes, visados..).
+  - interrelación con la UE.
+  - Aplicaciones de información clasificada.(de todo, tareas de programación, diseño, gestión, desarrollo).
 
 * Tareas en cuanto a sistemas, comunicaciones y protección de información:
-	- Explotación.
-	- Operación del hardware.
-	- CPD.
-	- Sistemas Windows, Linux.
-	- BD
-	- Entornos de desarrollo de producción y ajustes y despliegues necesarios.
-	- Comunicaciones y videoconferencia.
-	- Comunicaciones en el interior (telefonía hacia el interior) y móviles.
-	- Teléfonos satelitales (normalmente para el exterior).
-	- En cuanto a comunicaciones con el exterior, también son Clientes al 90% del lote
-	  4 del contrato unificado de comunicaciones de la Admin del Estado. Lote de R
-	  internacional, dado que se tiene 226 representaciones en el exterior entre
-	  embajadas, consulados y otro tipo de sedes como representaciones permanentes.
+  - Explotación.
+  - Operación del hardware.
+  - CPD.
+  - Sistemas Windows, Linux.
+  - BD
+  - Entornos de desarrollo de producción y ajustes y despliegues necesarios.
+  - Comunicaciones y videoconferencia.
+  - Comunicaciones en el interior (telefonía hacia el interior) y móviles.
+  - Teléfonos satelitales (normalmente para el exterior).
+  - En cuanto a comunicaciones con el exterior, también son Clientes al 90% del lote
+    4 del contrato unificado de comunicaciones de la Admin del Estado. Lote de R
+    internacional, dado que se tiene 226 representaciones en el exterior entre
+    embajadas, consulados y otro tipo de sedes como representaciones permanentes.
 * Movilidad: Los C1 y A2 tienen oportunidades para irse al exterior, a otras sedes en el extranjero, pero deben haber estado previamente en el ministerio 2 años (sede central), y del mismo modo, cuando finalicen su misión, deben estar 2 años de nuevo en los servicios centrales.
 
 
@@ -231,12 +232,12 @@ Por entrevista, el director. necesidad y deseo del funcionario
 * Tardes y productividad: (Hay un documento) la productividad se da por defecto a no ser que no la quiera (2 tardes). En otros ministerios no es así.
 * Nivel de entrada: nivel 15, complemento específico es de 3.771,74 euros.
 * Salario bruto nada más entrar: Parte público tabla C1 = Salario Base + CD + CE + Productividad.
-* Aparte de las pagas extras se da productividad adicional en fin de año con respecto al dinero que quede y suele ser bastante decente, al margen de gratificaciones por trabajo excepcional.	
+* Aparte de las pagas extras se da productividad adicional en fin de año con respecto al dinero que quede y suele ser bastante decente, al margen de gratificaciones por trabajo excepcional. 
 </details>
 
 # Nuevos Ministerios
 <details>
-   <summary><strong>Entrevista #14 - 13/04/20 - Ministerio de Inclusión, Seguridad Social y Migraciones</strong></summary>						
+   <summary><strong>Entrevista #14 - 13/04/20 - Ministerio de Inclusión, Seguridad Social y Migraciones</strong></summary>            
 
 #### Funciones
 * Plazas: 11 plazas se han pedido
@@ -257,7 +258,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 * Agustín de Betancourt,19 (Sistemas)
 * Metro Nuevos Ministerios
 #### Niveles, Productividades y bufandas
-* Nivel de entrada 15	
+* Nivel de entrada 15 
 * Especial dedicación: No la dan de entrada, suele esperar un poco para concederla. La dan de un día para otro en cuanto te la conceden.
 * 2 Tardes hasta las 18:00 de la tarde.
 * 235.74 euros brutos al mes. Aumenta conforme aumenta el nivel
@@ -270,10 +271,10 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 
 </details>
-	
+  
 <details>
   <summary><strong>Entrevista #7 - 7/4/20 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico🐧</strong></summary>
-			
+      
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
 #### Funciones
 * Se dividirá entre sistemas y desarrollo dependiendo de los perfiles, no hay un número fijo para cada una.
@@ -309,8 +310,8 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 <details>
   <summary><strong>Entrevista #4 - 5/4/20 16:20 - Ministerio de Transportes, Movilidad y Agenda Urbana</strong></summary>
-						
-[Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)	
+            
+[Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)  
 #### Funciones
 * depende de la Secretaría General de Transporte y Movilidad, dentro de la Secretaría de Estado de Infraestructuras, Transportes y vivienda
 * Entrevista con: Lourdes Chocano Higueras (Subdirectora Gral Adjunta) y Jorge Fombelle Mourelle (Jefe de área de Informática)
@@ -335,7 +336,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 <details>
   <summary><strong>Entrevista #20 20/04/20 - Ministerio de Trabajo y Economía Social</strong></summary>
-								  
+                  
 SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
 
 ###### Horario solo de mañana:
@@ -417,10 +418,10 @@ Por entrevista, el director. necesidad y deseo del funcionario
 </details>
 
 <details>
-  <summary><strong>Cuestionario - Ministerio de Igualdad</strong></summary>		
+  <summary><strong>Cuestionario - Ministerio de Igualdad</strong></summary>   
 <br \>
 
-* Calle Alcalá 34	
+* Calle Alcalá 34 
 
 [Cuestionario](https://docs.google.com/document/d/1r3D9RG5urQ-x7Ae2gxo1GBQOyQbo6xjCXb9M757mcCY/edit?usp=sharing)
 </details>
@@ -445,14 +446,14 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 </details>
 
-			
+      
 <details>
-  <summary><strong>Cuestionario - Ministerio de Educación y Formación Profesional</strong></summary>		
+  <summary><strong>Cuestionario - Ministerio de Educación y Formación Profesional</strong></summary>    
 <br \>
 
-* Calle Alcalá 34	
+* Calle Alcalá 34 
 
-[Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y)	
+[Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y) 
 </details>
 
 <details> 
@@ -474,7 +475,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 </details>
 
-# Colon	
+# Colon 
 
 <details>
 <summary><strong>Entrevista #10 - 8/4/2020 09:00 -  Ministerio de Justicia - Abogacía del Estado</strong></summary>
@@ -485,7 +486,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 </details>
 <details>
   <summary><strong>Entrevista #11 - 8/4/20 10:30 - Ministerio de Política Territorial</strong></summary>
-								          
+                          
 Paseo De la Castellana 3
 [Resumen 1](https://docs.google.com/document/d/1kR-0wkthXq2-LxLOWceo_bPogn-mM8V4tKk3e9eKtZw/edit?usp=sharing) | [Resumen 2](https://docs.google.com/document/d/1QJVZU0sJ8qUg1KvuBjUi8LquFfZf4ED7zAnx3GmnW9s/edit?usp=sharing)
 Servicios Centrales y delegaciones y subdelegaciones de Gobierno
@@ -497,21 +498,21 @@ Servicios Centrales y delegaciones y subdelegaciones de Gobierno
 José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodelación de las instalaciones)
 #### Niveles, Productividades y bufandas
 * Nivel de entrada 16
-* promoción a niveles superiores (indican como ejemplo la promo anterior)	
+* promoción a niveles superiores (indican como ejemplo la promo anterior) 
 * Productividad de 250€ (no es inmediato, sobre un par de meses)
 * 2 o 3 bufandas (pudiera ser como la cuantía de un mes más o menos, pero es variable)
 </details>
 
-		
+    
 # Atocha
 
 <details>
-  <summary><strong>Entrevista #17 - 19/04/2022 - Ministerio de Agricultura, Pesca y Alimentación</strong></summary>			
+  <summary><strong>Entrevista #17 - 19/04/2022 - Ministerio de Agricultura, Pesca y Alimentación</strong></summary>     
 
 Paseo de la Infanta Isabel 1
 #### Funciones
 #### Ubicación y transporte público
-#### Niveles, Productividades y bufandas	
+#### Niveles, Productividades y bufandas  
 </details>
 
 <details> 
@@ -543,9 +544,9 @@ desde el primer momento
 en principio 14-15
 Por entrevista, el director. necesidad y deseo del funcionario
 </details>
-		
+    
 
-	
+  
 
-			
+      
 
