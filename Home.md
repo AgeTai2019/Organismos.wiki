@@ -137,10 +137,12 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 
 <details> 
 <summary><strong>Entrevista #26 - 4/4/2022 -  Instituto Nacional de Estadística - S.G. TIC</strong></summary>
-<br \>
+<br \> <br \>
+* Serian todas las plazas para Av. de Manoteras 50 (se volveria a Castellana 183 cuando se terminen las obras en la fachada de este edificio, parece que va para largo) 
 
-* [MIniresumen1](https://docs.google.com/document/d/15HXaPiuIR0rib2NDT4iKQMNi21QZPYFKwHFEUuLY3dk/edit)
-[Miniresumen2](https://docs.google.com/document/d/1ETk_6xzbDQ4TtLevnHpdZ1B9aRHOIHvQxBjXlMK8qLc/edit)
+
+* [MIniresumen1](https://docs.google.com/document/d/15HXaPiuIR0rib2NDT4iKQMNi21QZPYFKwHFEUuLY3dk/edit) 
+* [Miniresumen2](https://docs.google.com/document/d/1ETk_6xzbDQ4TtLevnHpdZ1B9aRHOIHvQxBjXlMK8qLc/edit)
 </details>
 
 # Cuzco
