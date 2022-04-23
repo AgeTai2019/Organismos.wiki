@@ -514,7 +514,8 @@ Paseo de la Infanta Isabel 1
 
 <details> 
 <summary><strong>Entrevista #23 - 21/04/2022 - Ministerio de Derechos Sociales y Agenda 2030 - División TIC</strong></summary>
-* Ubicación: Paseo Del Prado 18 - 20 28014 Madrid (Madrid)
+* Ubicación: Paseo Del Prado 18 - 20 28014 Madrid 
+[Miniresumen](https://docs.google.com/document/d/1DkhkZgXttIvC1u3tcBuLeJFHCVbIWXHEoqsfS0whrzw/edit)
 
 </details>
 
