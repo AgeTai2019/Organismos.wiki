@@ -383,6 +383,14 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 
 </details>
 
+<details> 
+<summary><strong>Entrevista #25 - 22/4/2022 -  Ministerio de Inclusión, Seguridad Social y Migraciones - GISS</strong></summary>
+<br \>
+*  Edificio principal: José Abascal, 39. Con personal ubicado también en Agustín de Betancourt.
+
+
+</details>
+
 # Arturo Soria
 
 <details>
