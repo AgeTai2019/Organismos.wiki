@@ -417,6 +417,17 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 </details>
 
+<details>
+
+  <summary><strong>Ministerio de Agricultura, Pesca y Alimentación - Secretaría General de Agricultura y Alimentación - Fondo Español de Garantia Agraria (FEGA)</strong></summary>
+<br \>
+
+* Calle Beneficencia 8 [Plantilla FEGA](https://drive.google.com/file/d/1Z6gv-P-cEfLVR-Y4uJGV0DCqoF2G1KgM/view?usp=sharing)
+
+</details>
+
+
+
 # Centro-Sur
 <details>
 <summary><strong>Entrevista #15 - 18/04/22 12:30 - Ministerio de Justicia - S.G de Planificación y Gestión de Transformación Digital</strong></summary>
