@@ -130,7 +130,7 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 <summary><strong>Entrevista #24 - 22/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - D. Gral. Catastro</strong></summary>
 <br \>
 * Paseo de la Castellana 272
-<br \>
+
 [Resumen](https://docs.google.com/document/d/1zT7pr1FO0c7ACD68tUWuyuQv8-kxcrvoFm00YA5IlSs/edit)
 
 </details>
