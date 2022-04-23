@@ -22,92 +22,11 @@
 # Barrio del Pilar
 
 <details>
-<summary><strong>Entrevista #18 - Ministerio de Ciencia e Innovación - Instituto Salud Carlos III</strong></summary>
-Prestacion de servicios , cientificos tecnicos. Fomento y ejecucion de la investigacion en ciencias de salud y de la vida.
-Institucion de ambito estatal.
-Centro de microbiologia
-Centros de laboratorios
+<summary><strong>Entrevista #18 - Ministerio de Ciencia e Innovación - Secretaría General de Investigación - Instituto Salud Carlos III</strong></summary>
+<br \>
 
+* Avenida Monforte de Lemos 3 [Miniresumen Carlos III](https://docs.google.com/document/d/1rS-GDxdewup0DA-lMv8vHaHBXrFBF14l5yh3CWyvf3A/edit?usp=sharing) | [Cuestionario Carlos III](https://docs.google.com/document/d/1HGsIgnOflE6z32rbleeBqzm0_M1BsJ0A4sgA2VvcPWw/edit?usp=sharing)
 
-Organismo: Instituto de Salud Carlos III
-
-Ubicación/es: 
-sede 1 - Chamartin - La Paz 
-sede 2 - Majadahonda - C.C El carralero
-
-Entrevistado: Virgilio Yague Galaup
-
-Fecha de la entrevista: 20/04/2022
-
-HORARIO
-¿Qué horario tienen?
-
-Desde las hasta las y los Viernes desde las  hasta las       
-
-Horario de verano Desde las   hasta las    
-
-¿Hay opción de hacer tardes (productividad por especial dedicación)? ¿Cuántas son? ¿Se conceden de entrada?
-
-
-TELETRABAJO
-Actualmente, ¿hay posibilidad de teletrabajo? 1 dia
-¿Qué se espera hacer una vez salga el Real Decreto? segun RD
-
-
-NIVEL
-Nivel de entrada: el que asigne FP
-¿Qué política se sigue en cuanto al reparto de niveles?
-
-
-MOVILIDAD
-¿Hay sedes en provincias con puestos TAI? NO
-¿Cuántas plazas para TAI hay aproximadamente en las sedes provinciales?
-¿Hay posibilidad de acceder a estas plazas a corto medio plazo?
-
-SALARIO
-Sueldo bruto aproximado nada más entrar:
-
-¿Productividades? Si, suele tardar un año, en funcion del rendimiento de la persona.
-Productividad personal
-Productividad junio y diciembre
-
-CARACTERÍSTICAS DEL PUESTO
-
-Porcentaje entre plazas de desarrollo y sistemas. 
-Dependiendo del CV se intentará ajustar en diferentes proyectos, necesitan sistemas, seguridad, explotacion de entorno, desarrollo, soporte a usuario.
-¿Qué tareas se pueden realizar en cuanto a desarrollo?
-¿Qué tareas se pueden realizar en cuanto a sistemas?
-
-
-REPARTO DE PLAZAS
-En principio 2 plazas
-Grupo de 20 personas en Informatica
-Grupo de 30 personas externas.
-Si hay más de una plaza en el mismo organismo, ¿cómo se reparten las plazas? (Por orden de llegada, por posición en el listado de aprobados, por el código de la plaza, por curriculum…)
-
-SERVICIOS
-Parking: Si
-Comedor/cafetería: Si en Majadahonda, en Chamartin habia 2 cafeteria, usan el de CNO (Oncologia)
-Guardería: Si, en Chamartin
-Otros servicios:
-
-VACACIONES
-¿Cómo se gestionan las vacaciones, hay limitaciones en cuanto a periodos, juntar vacaciones con moscosos, coger semanas completas, etc.? ¿Hay algo que sea diferente con respecto a la mayoría de organismos en cuanto a vacaciones? Se pueden juntar los dias.
-
-INCORPORACIÓN
-¿Hay formación obligatoria al incorporarnos?
-
-CUPO DE DISCAPACIDAD
-¿El edificio está preparado para el acceso de personas con problemas de movilidad? Si.
-¿Es imprescindible utilizar cascos en el puesto de trabajo? Para videoconferencias, llamadas telefónicas, etc.
-¿Cuál es el nivel de ruido en el centro de trabajo?
-Planta sotano. y planta primera. se trabaja en despachos
-
-
-OTROS
-¿Hay previsiones de cambio de sede a corto o medio plazo?
-Aparte de lo que ofrece el INAP, ¿hay formación específica para puesto TIC?
-¿Cómo es la oficina? (Diáfano, despachos individuales, espacio entre mesas, etc.)
 
 
 </details>
@@ -120,7 +39,7 @@ Aparte de lo que ofrece el INAP, ¿hay formación específica para puesto TIC?
 * ![Logotipo-Metro_Principal_RGB_0 (1)](https://user-images.githubusercontent.com/5049260/163724769-1b6bf8a2-0c1d-4b3f-b89e-587d50653137.png)
  Barrio del Pilar, Herrera Oria
 * 🅿️ Si
-
+* [Presentación IMSERSO](https://drive.google.com/file/d/1MkYYE48M5gekFTQ-bK3GKQGrepolO185/view?usp=sharing) | [Mini resumen IMSERSO](https://docs.google.com/document/d/1vR_EKTCT3C7Ftzxq4VHWbcCAzUEyXflQZmIOjfeTR1k/edit?usp=sharing) | [Resumen V.G.A.](https://drive.google.com/file/d/1CbD1sTpGN4mM1c9LoDF_O2RqzgZFerZJ/view?usp=sharing)
 </details>
 
 
