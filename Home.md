@@ -2,7 +2,7 @@
 
 <details>
 
-  <summary>Ministerio de Asuntos Económicos y Transformación Digital - Secretaría de Estado de Economía y Apoyo a la Empresa - Instituto Nacional de Estadística</summary>
+  <summary>Ministerio de Asuntos Económicos y Transformación Digital - Secretaría de Estado de Economía y Apoyo a la Empresa - Instituto Nacional de Estadística (INE)</summary>
 <br \>
 
 * Avenida de Manoteras, 50 | [Mini Resumen 1](https://github.com/AgeTai2019/Organismos/blob/main/Miniresumen%201.pdf) | 
@@ -73,16 +73,6 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 
 [Resumen](https://docs.google.com/document/d/1zT7pr1FO0c7ACD68tUWuyuQv8-kxcrvoFm00YA5IlSs/edit)
 
-</details>
-
-<details> 
-<summary><strong>Entrevista #26 - 4/4/2022 -  Instituto Nacional de Estadística - S.G. TIC</strong></summary>
-<br \> 
-* Serian todas las plazas para Av. de Manoteras 50 (se volveria a Castellana 183 cuando se terminen las obras en la fachada de este edificio, parece que va para largo) 
-<br \>
-
-* [MIniresumen1](https://docs.google.com/document/d/15HXaPiuIR0rib2NDT4iKQMNi21QZPYFKwHFEUuLY3dk/edit) 
-* [Miniresumen2](https://docs.google.com/document/d/1ETk_6xzbDQ4TtLevnHpdZ1B9aRHOIHvQxBjXlMK8qLc/edit)
 </details>
 
 # Cuzco
