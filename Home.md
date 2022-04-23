@@ -447,6 +447,13 @@ Por entrevista, el director. necesidad y deseo del funcionario
 [Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y)	
 </details>
 
+<details> 
+<summary><strong>Entrevista #22 - 21/4/2020 11:00 -  Ministerio de Hacienda y Función Pública - G. de Servicios Web, Transparencia y Protección de Datos</strong></summary>
+
+* Ubicación: Calle Alcalá nº 9 – 4ª planta.
+
+</details>
+
 # Centro-Sur
 <details>
 <summary><strong>Entrevista #15 - 18/04/22 12:30 - Ministerio de Justicia - S.G de Planificación y Gestión de Transformación Digital</strong></summary>
