@@ -390,7 +390,9 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 * Centro de Desarrollo TGSS: C/Astros 5/7<br \>
 * Centro de Desarrollo INSS: C/Velázquez 157<br \>
 * Centro de Desarrollo ISM: C/Génova 20<br \>
-* Centro de Desarrollo IGSS C/Valenzuela 5
+* Centro de Desarrollo IGSS C/Valenzuela 5<br \><br \>
+
+Plazas solicitadas: 54, 30 en UPIS
 
 
 
