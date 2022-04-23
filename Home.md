@@ -4,8 +4,8 @@
 
   <summary>Ministerio de Asuntos Económicos y Transformación Digital - Secretaría de Estado de Economía y Apoyo a la Empresa - Instituto Nacional de Estadística</summary>
 <br \>
-* Avenida de Manoteras, 50
-[Mini Resumen 1](https://github.com/AgeTai2019/Organismos/blob/main/Miniresumen%201.pdf) | 
+
+* Avenida de Manoteras, 50 | [Mini Resumen 1](https://github.com/AgeTai2019/Organismos/blob/main/Miniresumen%201.pdf) | 
 [Mini resumen 2](https://github.com/AgeTai2019/Organismos/blob/main/Miniresumen%202.pdf)
 </details>
 
@@ -13,6 +13,7 @@
 
   <summary>Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática - Subsecretaría de la Presidencia, Relaciones con las Cortes y Memoria Democrática - Agencia Estatal Boletín Oficial del Estado</summary>
 <br \>
+
 * Avenida de Manoteras, 50
 
 </details>
