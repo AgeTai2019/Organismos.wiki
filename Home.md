@@ -493,15 +493,7 @@ José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodel
 * Productividad de 250€ (no es inmediato, sobre un par de meses)
 * 2 o 3 bufandas (pudiera ser como la cuantía de un mes más o menos, pero es variable)
 </details>
-<details>
-  <summary><strong>Ministerio de Sanidad</strong></summary>
 
-#### Funciones
-#### Ubicación y transporte público
-Paseo del Prado 18 - 20
-#### Niveles, Productividades y bufandas
-	
-</details>
 		
 # Atocha
 
@@ -514,12 +506,15 @@ Paseo de la Infanta Isabel 1
 #### Niveles, Productividades y bufandas	
 </details>
 
-<details>
-    <summary> 21/04/2022 - Ministerio de Sanidad - División TIC</summary>
-<br \>
-[Mini resumen](https://docs.google.com/document/d/1VPog5g3xh172P_pK-KQtS9neahHZ-h37ej-ALvYRS9o/edit?usp=drivesdk)
+<details> 
+<summary><strong>Entrevista #21 - 21/04/2022 - Ministerio de Sanidad - División TIC</strong></summary>
+
+* Ubicación: Paseo Del Prado 18 - 20 28014 Madrid (Madrid)
+[Miniresumen](https://docs.google.com/document/d/1VPog5g3xh172P_pK-KQtS9neahHZ-h37ej-ALvYRS9o/edit)
+
 
 </details>
+
 
 
 # Pozuelo
