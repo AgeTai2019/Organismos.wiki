@@ -386,7 +386,12 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 <details> 
 <summary><strong>Entrevista #25 - 22/4/2022 -  Ministerio de Inclusión, Seguridad Social y Migraciones - GISS</strong></summary>
 <br \>
-*  Edificio principal: José Abascal, 39. Con personal ubicado también en Agustín de Betancourt.
+*  La sede principal está en la calle Doctor Tolosa Latour s/n, al lado del hospital 12 de octubre. No obstante, también podrían salir plazas en las siguientes ubicaciones:<br \>
+* Centro de Desarrollo TGSS: C/Astros 5/7<br \>
+* Centro de Desarrollo INSS: C/Velázquez 157<br \>
+* Centro de Desarrollo ISM: C/Génova 20<br \>
+* Centro de Desarrollo IGSS C/Valenzuela 5
+
 
 
 </details>
