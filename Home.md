@@ -120,7 +120,7 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 # Plaza de Castilla
 
 <details> 
-<summary><strong>Entrevista #3 - 4/4/2020 17:00 -  Ministerio de Hacienda y Función Pública - IGAE</strong></summary>
+<summary><strong>Entrevista #3 - 4/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - IGAE</strong></summary>
 <br \>
 
 [Resumen](https://docs.google.com/document/d/1VyP4CSSpTDdbEle3Q2Nxk51Lz-1Nbyxm/edit?usp=sharing&ouid=113522589589695841092&rtpof=true&sd=true)
