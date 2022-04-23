@@ -5,8 +5,8 @@
   <summary>Ministerio de Asuntos Económicos y Transformación Digital - Secretaría de Estado de Economía y Apoyo a la Empresa - Instituto Nacional de Estadística</summary>
 <br \>
 
-[Mini Resumen 1](https://github.com/AgeTai2019/Organismos/blob/main/Miniresumen%201.pdf)
-
+[Mini Resumen 1](https://github.com/AgeTai2019/Organismos/blob/main/Miniresumen%201.pdf) | 
+[Mini resumen 2](https://github.com/AgeTai2019/Organismos/blob/main/Miniresumen%202.pdf)
 </details>
 
 # Barrio del Pilar
