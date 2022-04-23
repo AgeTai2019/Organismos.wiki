@@ -126,6 +126,14 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 [Resumen](https://docs.google.com/document/d/1VyP4CSSpTDdbEle3Q2Nxk51Lz-1Nbyxm/edit?usp=sharing&ouid=113522589589695841092&rtpof=true&sd=true)
 </details>
 
+<details> 
+<summary><strong>Entrevista #24 - 22/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - D. Gral. Catastro</strong></summary>
+<br \>
+* Paseo de la Castellana 272
+[Miniresumen1](https://docs.google.com/document/d/1zT7pr1FO0c7ACD68tUWuyuQv8-kxcrvoFm00YA5IlSs/edit)
+
+</details>
+
 # Cuzco
 <details>
   <summary><strong>Entrevista #1 - 7/4/20 10:00 - Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
