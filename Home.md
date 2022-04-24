@@ -356,6 +356,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 <br \>
 
 * Calle Bolsa, 8  (plazas donde ponga "División")
+[Resumen](https://docs.google.com/document/d/1d032wAl4EUn_PrR0bHe2lIwQP9iWlwILlZyysgsJxRM/edit)
 
 </details>
 
