@@ -373,7 +373,9 @@ Por entrevista, el director. necesidad y deseo del funcionario
 <details> 
 <summary><strong>Entrevista #2 - 1/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - SGTIC</strong></summary>
 
-[Notas](https://drive.google.com/drive/folders/1Vx-D3rsusXzutc9Mn1fN3Oy2Hh6hAcKc)
+[Resumen](https://docs.google.com/document/d/1MU3SqtxYtmDIz2NwB3rkja1D_skfx7zdkGDMLFR2zNE/edit)
+[Entrevista](https://docs.google.com/document/d/1WML93CCX78dokmId2wUatKfpkWR5Gxrx/edit)
+[Resumen2](https://docs.google.com/document/d/1M9KUB7DL24aQBG0zYCxU5OkaVgtwtFtn/edit)
 
 #### Funciones
 #### Ubicación y transporte público
