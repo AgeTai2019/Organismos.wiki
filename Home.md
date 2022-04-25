@@ -349,6 +349,13 @@ Por entrevista, el director. necesidad y deseo del funcionario
   * Bus: 70 - Parada(228) Arturo Soria - Josefa Valcárcel
 </details>
 
+<details>
+  <summary><strong>Entrevista #27 - 25/5/22 - Ministerio de Trabajo y Economía Social - SEPE</strong></summary>
+ 
+ * Ministerio de Trabajo y Economía Social - SEPE
+ 
+</details>
+
 # Centro
 
 <details>
