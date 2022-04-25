@@ -128,6 +128,16 @@ en principio 14-15
 Por entrevista, el director. necesidad y deseo del funcionario
 </details>
 
+<details>
+
+  <summary>Entrevista #29 - Ministerio de Hacienda y Función Pública - Tribunal Económico Administrativo Central
+ TEAC/summary>
+<br \>
+
+* C. Panamá, 1, 28036 Madrid
+
+</details>
+
 # Linea 9
 
 <details>
