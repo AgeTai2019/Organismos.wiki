@@ -352,7 +352,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 <details>
   <summary><strong>Entrevista #27 - 25/5/22 - Ministerio de Trabajo y Economía Social - SEPE</strong></summary>
  
- * Ministerio de Trabajo y Economía Social - SEPE
+ * C. Condesa de Venadito, 9
  
 </details>
 
