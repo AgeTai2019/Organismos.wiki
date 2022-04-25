@@ -9,18 +9,10 @@
 [Mini resumen 2](https://github.com/AgeTai2019/Organismos/blob/main/Miniresumen%202.pdf)
 </details>
 
-<details>
-
-  <summary>Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática - Subsecretaría de la Presidencia, Relaciones con las Cortes y Memoria Democrática - Agencia Estatal Boletín Oficial del Estado</summary>
-<br \>
-
-* Avenida de Manoteras, 50
-
-</details>
 
 <details>
 
-  <summary>Entrevista #28 - Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática de España - Agencia Estatal BOE</summary>
+  <summary>Entrevista #28 - Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática - Subsecretaría de la Presidencia, Relaciones con las Cortes y Memoria Democrática - Agencia Estatal Boletín Oficial del Estado</summary>
 <br \>
 
 * Av. de Manoteras, 54 
