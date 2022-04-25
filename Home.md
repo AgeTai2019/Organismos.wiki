@@ -130,8 +130,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 <details>
 
-  <summary>Entrevista #29 - Ministerio de Hacienda y Función Pública - Tribunal Económico Administrativo Central
- TEAC/summary>
+  <summary><strong>Entrevista #29 - Ministerio de Hacienda y Función Pública - Tribunal Económico Administrativo Central TEAC</strong></summary>
 <br \>
 
 * C. Panamá, 1, 28036 Madrid
