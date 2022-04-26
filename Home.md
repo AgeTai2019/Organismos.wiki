@@ -82,7 +82,7 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
   <summary><strong>Entrevista #1 - 7/4/22 10:00 - Ministerio de Asuntos Económicos y Transformación Digital - Subsecretaría de Asuntos Económicos y Transformación Digital - S.G. de Tecnologias de la Informacion y las Comunicaciones</strong></summary>
 <br \>
                  
-* Paseo de la Castellana 162 [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing)
+* Paseo de la Castellana 162 [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing) | [plantila](https://drive.google.com/file/d/1claQMuBqi9B6ltmanCPeaU_BjBFtvo4t/view?usp=sharing)
 
 
 
