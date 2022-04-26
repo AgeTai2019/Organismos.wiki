@@ -70,6 +70,7 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 <details> 
 <summary><strong>Entrevista #24 - 22/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - D. Gral. Catastro</strong></summary>
 <br \>
+
 * Paseo de la Castellana 272
 
 [Resumen](https://docs.google.com/document/d/1zT7pr1FO0c7ACD68tUWuyuQv8-kxcrvoFm00YA5IlSs/edit)
@@ -78,14 +79,13 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 
 # Cuzco
 <details>
-  <summary><strong>Entrevista #1 - 7/4/22 10:00 - Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
-                
-SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing)
-#### Funciones
-#### Ubicación y transporte público
-* Paseo de la Castellana 162
-* Metro Cuzco
-#### Niveles, Productividades y bufandas
+  <summary><strong>Entrevista #1 - 7/4/22 10:00 - Ministerio de Asuntos Económicos y Transformación Digital - Subsecretaría de Asuntos Económicos y Transformación Digital - S.G. de Tecnologias de la Informacion y las Comunicaciones</strong></summary>
+<br \>
+                 
+* Paseo de la Castellana 162 [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing)
+
+
+
 </details>
 
 <details>
