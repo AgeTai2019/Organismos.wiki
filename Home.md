@@ -89,12 +89,11 @@ SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBU
 </details>
 
 <details>
-  <summary><strong>Entrevista #13 - 12/4/22 10:00 - Ministerio de Ciencia e Innovación</strong></summary>
-                          
-Paseo de la Castellana 162
-#### Presentación y Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
+  <summary><strong>Entrevista #13 - 12/4/22 10:00 - Ministerio de Ciencia e Innovación - Subsecretaría de Ciencia e Innovación - División de Tecnologías de la Información</strong></summary>
+  <br \>
+                        
+* Paseo de la Castellana 162  [Mini resumen](https://drive.google.com/file/d/1l6jVQyVj2kh4H4jFckXfzVfU2iBby5cu/view?usp=sharing)
+
 </details>
 <details>
   <summary><strong>Entrevista #16 - 19/4/22 11:00 - Ministerio de Industria, Comercio y Turismo</strong></summary>
