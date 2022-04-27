@@ -342,6 +342,17 @@ Todas las plazas son para Madrid y luego distribuyen
 
 </details>
 
+# Vicente Aleixandre 
+
+<details>
+  <summary><strong>Entrevista #31 - 26/4/22 Ministerio de Hacienda y Función Pública - MUFACE</strong></summary>
+ 
+ * Paseo Juan XXIII nº 26
+
+[Miniresumen](https://docs.google.com/document/d/1huAdUUnF3fJHHhCO5uMoYSyT_lD0OfshOb4RB1iNzVk/edit)
+
+</details>
+
 # Arturo Soria
 
 <details>
