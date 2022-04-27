@@ -350,7 +350,11 @@ Todas las plazas son para Madrid y luego distribuyen
 [Plantilla Entrevista](https://docs.google.com/document/d/1hz_HzHbzhN4vP0wLMXxL7ITN89JtfegW/edit)
 [Miniresumen](https://docs.google.com/document/d/1nRS4wI44_hLMhbvLheSbu2b2C59QfhPgrhX49YmsF4k/edit)
 
-
+* Dev ✅ 
+* Sysadmin
+   * Microsoft (on-premises),Azure
+   * Computer Management, end user support
+   * Possibility of providing internal training to end users in matters auch us digital administration or computer related courses of General interest, as well as proposal and execution of new projects in areas like security or BI.
 </details>
 
 # Vicente Aleixandre 
