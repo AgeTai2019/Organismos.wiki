@@ -362,6 +362,7 @@ Todas las plazas son para Madrid y luego distribuyen
 
 [Miniresumen](https://docs.google.com/document/d/1huAdUUnF3fJHHhCO5uMoYSyT_lD0OfshOb4RB1iNzVk/edit)
 
+[plantila](https://docs.google.com/document/d/1dRocXQ7N0eXQkP88_g42wyvhyQGBeYdX/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
 </details>
 
 # Arturo Soria
