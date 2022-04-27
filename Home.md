@@ -541,6 +541,19 @@ José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodel
 
 </details>
 
+<details> 
+<summary><strong>Entrevista #32 - 26/04/2022 - Ministerio de Sanidad - D. G. de Salud Digital</strong></summary>
+<br \>
+
+* Ubicación: Paseo Del Prado 18 - 20 28014 Madrid (Madrid) 
+
+[Miniresumen 1](https://docs.google.com/document/d/1-qZLvzRFx6FIn3Dcwa5PpHXAyq4FDag7OvofzVxgzRo/edit)
+[MIniresumen 2](https://docs.google.com/document/d/113zAQ-Tz8djvTTWhr1p82Kp0UOAR_QDS73b1nFZytRM/edit)
+[MIniresumen 3](https://docs.google.com/document/d/1uS6RmIx6-PEpu1klCD72vONzc4QMmesABz9ao7C0Abk/edit)
+[Miniresumen 4](https://docs.google.com/document/d/16vqPUa2Ik8W-X5dIrNoP_xIwDErCOF6rODqKLbgx0As/edit)
+
+</details>
+
 # Pozuelo
 
 <details>
