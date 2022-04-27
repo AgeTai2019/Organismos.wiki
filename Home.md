@@ -364,8 +364,8 @@ Todas las plazas son para Madrid y luego distribuyen
 
 [plantila](https://docs.google.com/document/d/1dRocXQ7N0eXQkP88_g42wyvhyQGBeYdX/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
 
-Dev: ✅ 
-Tech support: Puesto de trabajo y CAU: Gestión del puesto de trabajo inteligente en colaboración con la SGAD. Elaboración de un pliego para crear un CAU de soporte a las aplicaciones de Muface que, actualmente, no existe.
+* Dev: ✅ 
+* Tech support: Puesto de trabajo y CAU: Gestión del puesto de trabajo inteligente en colaboración con la SGAD. Elaboración de un pliego para crear un CAU de soporte a las aplicaciones de Muface que, actualmente, no existe.
 
 </details>
 
