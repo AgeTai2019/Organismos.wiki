@@ -355,6 +355,7 @@ Todas las plazas son para Madrid y luego distribuyen
    * Microsoft (on-premises),Azure
    * Computer Management, end user support
    * Possibility of providing internal training to end users in matters auch us digital administration or computer related courses of General interest, as well as proposal and execution of new projects in areas like security or BI.
+* Additional hours might be approved once the employee shows commitment and does the task according to general quality Standard. It's not inmediatly.
 </details>
 
 # Vicente Aleixandre 
