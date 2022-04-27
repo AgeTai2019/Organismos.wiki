@@ -332,7 +332,15 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 
 </details>
 
+<details>
+  <summary><strong>Entrevista #30 - 26/4/22 Ministerio de Ciencia e Innovación - CSIC</strong></summary>
+ 
+ * Complejo María de Molina, Serrano. Calle Pinar 19 (Republica Argentina y Gregorio Marañón).
+Todas las plazas son para Madrid y luego distribuyen
 
+[Miniresumen](https://docs.google.com/document/d/18PLnh-KS4Qq-VJgzPwMImTy8KnPiIGaEsN9AwIVP6uQ/edit)
+
+</details>
 
 # Arturo Soria
 
