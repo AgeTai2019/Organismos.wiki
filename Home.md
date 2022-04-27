@@ -454,6 +454,16 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 </details>
 
+<details> 
+<summary><strong>Entrevista #33 - 27/4/2022 Ministerio de Consumo - División de Tecnologías y Servicios de la Información</strong></summary>
+
+*  Alcalá 27
+*  Alcalá 57
+
+[Miniresumen 1](https://docs.google.com/document/d/1FehuVUbeMJQiWQq4v2mHl1i15TnIaYvIGoswg6LlnvQ/edit)
+[Miniresumen 2](https://docs.google.com/document/d/1dDZN0EhV7i5qNI32WCCPBa6BfZIEPAHP3h_8MAdufcw/edit)
+
+</details>
 
 
 # Centro-Sur
