@@ -585,6 +585,14 @@ José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodel
 
 </details>
 
+<details>
+
+  <summary><strong>Plantilla de Entrevista - Centro de Estudios y Experimentación de Obras Públicas (CEDEX)</strong></summary>
+
+* C/ Alfonso XII, 3
+
+</details>
+
 # Pozuelo
 
 <details>
