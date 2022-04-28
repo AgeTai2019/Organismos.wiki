@@ -357,7 +357,7 @@ Todas las plazas son para Madrid y luego distribuyen
    * Possibility of providing internal training to end users in matters auch us digital administration or computer related courses of General interest, as well as proposal and execution of new projects in areas like security or BI.
 </details>
 
-# Vicente Aleixandre 
+# Vicente Aleixandre - Moncloa
 
 <details>
   <summary><strong>Entrevista #31 - 26/4/22 Ministerio de Hacienda y Función Pública - MUFACE</strong></summary>
@@ -371,6 +371,15 @@ Todas las plazas son para Madrid y luego distribuyen
 * 280€/2 tardes + 2 extras variables
 * Dev: ✅ 
 * Tech support: Puesto de trabajo y CAU: Gestión del puesto de trabajo inteligente en colaboración con la SGAD. Elaboración de un pliego para crear un CAU de soporte a las aplicaciones de Muface que, actualmente, no existe.
+
+</details>
+
+<details>
+<summary><strong>Entrevista #35 - 28/04/22 Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática de España - S. G. TIC</strong></summary>
+
+* Complejo Moncloa
+[Miniresumen 1](https://docs.google.com/document/d/1hIhH-dAFmHSZwCcBEPhCFKoWpH_vDe747y86NaPCOac/edit)
+[Miniresumen 2](https://docs.google.com/document/d/12eYJQlML6sw7rdFx2SQKPbH0Z09AQ2c5CY8L_xdi2WQ/edit)
 
 </details>
 
