@@ -357,6 +357,14 @@ Todas las plazas son para Madrid y luego distribuyen
    * Possibility of providing internal training to end users in matters auch us digital administration or computer related courses of General interest, as well as proposal and execution of new projects in areas like security or BI.
 </details>
 
+<details>
+  <summary><strong>Entrevista #36 - Ministerio de Educación y Formación Profesional</strong></summary>    
+<br \>
+
+* Dos sedes de la SGTIC: Calle Vitruvio 4, y calle Alcalá 34
+</details>
+
+
 # Vicente Aleixandre - Moncloa
 
 <details>
@@ -382,6 +390,7 @@ Todas las plazas son para Madrid y luego distribuyen
 [Miniresumen 2](https://docs.google.com/document/d/12eYJQlML6sw7rdFx2SQKPbH0Z09AQ2c5CY8L_xdi2WQ/edit)
 
 </details>
+
 
 # Arturo Soria
 
@@ -458,12 +467,10 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
       
 <details>
-  <summary><strong>Cuestionario - Ministerio de Educación y Formación Profesional</strong></summary>    
+  <summary><strong>Entrevista #36 - Ministerio de Educación y Formación Profesional</strong></summary>    
 <br \>
 
-* Calle Alcalá 34 
-
-[Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y) 
+* Dos sedes de la SGTIC: Calle Vitruvio 4, y calle Alcalá 34
 </details>
 
 <details> 
