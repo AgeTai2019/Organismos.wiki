@@ -283,54 +283,14 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 </details>
 
-<details>
-  <summary><strong>Entrevista #20 20/04/22 - Ministerio de Trabajo y Economía Social</strong></summary>
-                  
-SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
+## Notas sobre charla informativa #20 - Ministerio de Trabajo y Economía Social</strong></summary>
 
-###### Horario solo de mañana:
-* Jornada semanal regular: 35 horas
-* Jornada verano: 32,5 horas.
-* Parte fija: de 9:00 a 14:00 horas.
-* Parte variable: de 7:00 a 9:00 horas y de 14:00 a 15:00 horas.
-
-###### Horario de mañana y tarde (productividad):
-* Jornada semanal regular: 37,5 horas
-* Jornada verano: 35 horas.
-* Parte fija: de 9:00 a 14:30 horas.
-* Parte variable: de 7:00 a 9:00 horas, de 14:30 a 15:30 horas y de 16:00 a 19:00 horas.
-
-#### PRODUCTIVIDAD:
-Se conceden cuando el usuario puede realizar su trabajo de forma autónoma (2-3 meses).No se conceden nuevas productividades durante el periodo de verano (junio-septiembre), pero si ya se tiene concedida se percibe.
-Al menos 2 tardes/semana (en verano no).
-Hay que realizar al menos 2,5 h/semana a partir de las 16h para considerar efectiva la productividad
-
-#### TELETRABAJO
-1 día/semana o bien las tardes.
-Pendientes de la aprobación del RD de Función Pública y la posterior adaptación del mismo al Departamento
-
-#### NIVEL
-Nivel de entrada: el que establezca Función Pública en las plazas que ofrece. No depende de nuestro Organismo.
-
-#### SALARIO
-Sueldo bruto aproximado nada más entrar:
-Las cuantías de sueldo y complemento de destino se establecen por Ley de Presupuestos Generales del Estado.El complemento específico dependerá de la plaza asignada a cada uno entre las ofertadas por Función Pública.
-
-#### SERVICIOS
-Parking: Sí
-Comedor/cafetería: Sí
-Otros servicios: Correos
-
-#### VACACIONES
-Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero de 2019 de la SEFP por la que se dictan instrucciones sobre jornada y horarios de trabajo del personal al servicio de la Administración General del Estado y sus organismos públicos.
-#### INCORPORACIÓN
-¿Hay formación obligatoria al incorporarnos? No.
-#### CUPO DE DISCAPACIDAD
-¿El edificio está preparado para el acceso de personas con problemas de movilidad? Sí
-#### OTROS
-¿Hay previsiones de cambio de sede a corto o medio plazo? No  Aparte de lo que ofrece el INAP, ¿hay formación específica para puestos TIC? Sí
-
-</details>
+* Previsión: De 20 a 25 plazas
+* Comedor 3,5 plato combinado. 0,5 café
+* Sistemas: Técnico y gestión
+* Complemento Mensual: 229,04 € (2 tardes a la semana. Aunque no se da de entrada se puede conseguir pronto)          
+* Zona Nuevos Ministerios        
+* Valoración positiva compañero en Excel Información de destinos.
 
 <details>
   <summary><strong>Entrevista #30 - 26/4/22 Ministerio de Ciencia e Innovación - CSIC</strong></summary>
