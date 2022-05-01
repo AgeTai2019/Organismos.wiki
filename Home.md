@@ -91,7 +91,7 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 </details>
 
 <details>
-  <summary><strong>Entrevista #13 - 12/4/22 10:00 - Ministerio de Ciencia e Innovación - Subsecretaría de Ciencia e Innovación - División de Tecnologías de la Información</strong></summary>
+  <summary><strong>Entrevista #13 - 12/4/22 10:00 - Ministerio de Ciencia e Innovación - Subsecretaría de Ciencia e Innovación - División de Tecnologías de la Información (12+)</strong></summary>
   <br \>
                         
 * Paseo de la Castellana 162  [Mini resumen](https://drive.google.com/file/d/1l6jVQyVj2kh4H4jFckXfzVfU2iBby5cu/view?usp=sharing)
