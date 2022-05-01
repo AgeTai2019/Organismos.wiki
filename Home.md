@@ -224,7 +224,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 </details>
   
 <details>
-  <summary><strong>Entrevista #7 - 7/4/22 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico🐧</strong></summary>
+  <summary><strong>Entrevista #7 - 7/4/22 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico (+8)</strong></summary>
       
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
 #### Funciones
