@@ -188,7 +188,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 # Nuevos Ministerios
 <details>
-   <summary><strong>Entrevista #14 - 13/04/22 - Ministerio de Inclusión, Seguridad Social y Migraciones (11)</strong></summary>            
+   <summary><strong>Entrevista #14 - 13/04/22 - Ministerio de Inclusión, Seguridad Social y Migraciones (11+g)</strong></summary>            
 
 #### Funciones
 * Plazas: 11 plazas se han pedido
@@ -224,7 +224,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 </details>
   
 <details>
-  <summary><strong>Entrevista #7 - 7/4/22 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico (+8)</strong></summary>
+  <summary><strong>Entrevista #7 - 7/4/22 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico (8g+t)</strong></summary>
       
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
 #### Funciones
