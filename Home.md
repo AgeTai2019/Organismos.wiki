@@ -61,14 +61,14 @@ La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pe
 # Plaza de Castilla
 
 <details> 
-<summary><strong>Entrevista #3 - 4/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - Subsecretaría de Hacienda y Función Pública - Intervención General de la Administración del Estado (IGAE)</strong></summary>
+<summary><strong>Entrevista #3 - 4/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - Subsecretaría de Hacienda y Función Pública - Intervención General de la Administración del Estado (17t-)(IGAE)</strong></summary>
 <br \>
 
 * Mateo Inurria,15 y Agustin de Foxá, 25 [Resumen IGAE](https://drive.google.com/file/d/12fpU43-lYqUeXeM9tgxopOUEmhcuBvny/view?usp=sharing)
 </details>
 
 <details> 
-<summary><strong>Entrevista #24 - 22/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - D. Gral. Catastro (6)</strong></summary>
+<summary><strong>Entrevista #24 - 22/4/2022 17:00 -  Ministerio de Hacienda y Función Pública - D. Gral. Catastro (6t)</strong></summary>
 <br \>
 
 * Paseo de la Castellana 272
