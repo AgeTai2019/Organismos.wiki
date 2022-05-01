@@ -32,7 +32,7 @@
 
 </details>
 <details>
-  <summary><strong>Entrevista #9 - 7/4/22 17:00 - Ministerio de Derechos Sociales y Agenda 2030 - Secretaría de Estado de Derechos Sociales - Instituto de Mayores y Servicios Sociales (IMSERSO) (1)</strong></summary>
+  <summary><strong>Entrevista #9 - 7/4/22 17:00 - Ministerio de Derechos Sociales y Agenda 2030 - Secretaría de Estado de Derechos Sociales - Instituto de Mayores y Servicios Sociales (IMSERSO) (1t)</strong></summary>
 <br \>
                 
 * AVDA. DE LA ILUSTRACIÓN, S/N
