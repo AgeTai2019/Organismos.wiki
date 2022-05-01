@@ -188,7 +188,7 @@ Por entrevista, el director. necesidad y deseo del funcionario
 
 # Nuevos Ministerios
 <details>
-   <summary><strong>Entrevista #14 - 13/04/22 - Ministerio de Inclusión, Seguridad Social y Migraciones</strong></summary>            
+   <summary><strong>Entrevista #14 - 13/04/22 - Ministerio de Inclusión, Seguridad Social y Migraciones (11)</strong></summary>            
 
 #### Funciones
 * Plazas: 11 plazas se han pedido
